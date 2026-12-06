@@ -10,8 +10,6 @@ I'm a frontend engineer building mobile apps with **React Native and Expo**, wit
 
 I built this notebook-style action game solo with Expo and React Native Skia. The game draws its backgrounds, characters, and effects live on a single Skia canvas instead of using sprites.
 
-[![Doodle Brawl gameplay with the English interface](./doodle-brawl-gameplay-en.gif)](https://apps.apple.com/us/app/doodle-brawl-ink-hero/id6815540477)
-
 [App Store](https://apps.apple.com/us/app/doodle-brawl/id6815540477) · [Google Play](https://play.google.com/store/apps/details?id=kr.doodlebrawl.game&hl=en) · [Devlog](https://beonn.itch.io/doodle-brawl/devlog/1825578/doodle-brawl-ink-hero-how-did-the-first-5-minutes-feel)
 
 ## Upstream contributions
@@ -27,3 +25,4 @@ I built this notebook-style action game solo with Expo and React Native Skia. Th
 ## React Native UI experiments
 
 On [Native Bloom](https://nativebloom.dev/catalog/authors/lee-young-min), I share interactive UI experiments, including a jelly keyboard, a honey-drip pull-to-refresh, and a wet-ink brush.
+
